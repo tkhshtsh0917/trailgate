@@ -19,7 +19,7 @@ Repository = "https://github.com/tkhshtsh0917/trailgate"
 trailgate = "trailgate.cli:main"
 
 [project.optional-dependencies]
-bulk-parquet = ["pyarrow>=26,<27"]
+bulk-parquet = ["pyarrow>=26,<28"]
 live = [
     "langfuse>=4.8.1,<6",
     "openai>=2",
